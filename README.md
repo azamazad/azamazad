@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Azam!
 
-<!--
-**azamazad/azamazad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 Data Analyst | Power BI | SQL | Python | Azure  
+📊 I build dashboards, automate data workflows, and solve business problems.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Power BI, DAX, Data Modeling  
+- SQL (T-SQL, MySQL)  
+- Python (Pandas, NumPy)  
+- Azure Fundamentals  
+- Databricks (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📘 Projects
+- **Sales Analytics Dashboard (Power BI)**
+- **Customer Segmentation (Python)**
+- **ETL Pipeline Demo (SQL + Azure)**
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/azam-azad-0b849879/ 
+- Email: azam.azad999@gmail.com
